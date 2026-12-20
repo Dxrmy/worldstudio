@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "worldstudio",
+  "version": "${version}",
+  "name": "WorldStudio",
+  "description": "Grid save viewer, pre-load & live NBT/Inventory/Map/Chunk inspector, and in-game MCEdit region editor.",
+  "authors": ["User"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.worldstudio.WorldStudioClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "worldstudio.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

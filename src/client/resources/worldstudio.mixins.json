@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.worldstudio.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "SelectWorldScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
