@@ -4,7 +4,7 @@
   "version": "${version}",
   "name": "WorldStudio",
   "description": "Grid save viewer, pre-load & live NBT/Inventory/Map/Chunk inspector, and in-game MCEdit region editor.",
-  "authors": ["User"],
+  "authors": ["Dxrmy"],
   "license": "MIT",
   "environment": "client",
   "entrypoints": {
